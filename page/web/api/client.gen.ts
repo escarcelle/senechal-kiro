@@ -818,7 +818,7 @@ export type BackupsSetupStateFieldCode = BackupsSetupStateError | "malformed" | 
 /**
  * Read how the backups stand during the setup
  *
- * Answers when the last good one was made, whether one is being made, what is wrong, how many of each thing there are now, in which time zone the hour of the nightly one is, and how the last way back went.
+ * Answers when the last good one was made, whether one is being made, what is wrong, how many of each thing there are now, at which hour the nightly one is made, in which time zone and how many of each kind are to stay, and how the last way back went.
  */
 export const backupsSetupStateEndpoint = {
   name: "backups.setup.state",
@@ -850,7 +850,7 @@ export const backupsSetupStateEndpoint = {
 /**
  * Read how the backups stand during the setup
  *
- * Answers when the last good one was made, whether one is being made, what is wrong, how many of each thing there are now, in which time zone the hour of the nightly one is, and how the last way back went.
+ * Answers when the last good one was made, whether one is being made, what is wrong, how many of each thing there are now, at which hour the nightly one is made, in which time zone and how many of each kind are to stay, and how the last way back went.
  */
 export function backupsSetupState(opts?: ClientOpts): globalThis.Promise<ClientResult<State, BackupsSetupStateError, 200>> {
   return clientRequest<State, BackupsSetupStateError, 200>(buildSpec(() => backupsSetupStateEndpoint.request()), backupsSetupStateEndpoint.decode, opts);
@@ -865,7 +865,7 @@ export type BackupsStateFieldCode = BackupsStateError | "malformed" | "required"
 /**
  * Read how the backups stand
  *
- * Answers when the last good one was made, whether one is being made, what is wrong, how many of each thing there are now, in which time zone the hour of the nightly one is, and how the last way back went.
+ * Answers when the last good one was made, whether one is being made, what is wrong, how many of each thing there are now, at which hour the nightly one is made, in which time zone and how many of each kind are to stay, and how the last way back went.
  */
 export const backupsStateEndpoint = {
   name: "backups.state",
@@ -897,7 +897,7 @@ export const backupsStateEndpoint = {
 /**
  * Read how the backups stand
  *
- * Answers when the last good one was made, whether one is being made, what is wrong, how many of each thing there are now, in which time zone the hour of the nightly one is, and how the last way back went.
+ * Answers when the last good one was made, whether one is being made, what is wrong, how many of each thing there are now, at which hour the nightly one is made, in which time zone and how many of each kind are to stay, and how the last way back went.
  */
 export function backupsState(opts?: ClientOpts): globalThis.Promise<ClientResult<State, BackupsStateError, 200>> {
   return clientRequest<State, BackupsStateError, 200>(buildSpec(() => backupsStateEndpoint.request()), backupsStateEndpoint.decode, opts);

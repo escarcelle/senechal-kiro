@@ -4101,7 +4101,7 @@ Errors of backups.setup.runs
 
 Read how the backups stand during the setup
 
-Answers when the last good one was made, whether one is being made, what is wrong, how many of each thing there are now, in which time zone the hour of the nightly one is, and how the last way back went.
+Answers when the last good one was made, whether one is being made, what is wrong, how many of each thing there are now, at which hour the nightly one is made, in which time zone and how many of each kind are to stay, and how the last way back went.
 
 Access\: an API key
 
@@ -4134,7 +4134,7 @@ Errors of backups.setup.state
 
 Read how the backups stand
 
-Answers when the last good one was made, whether one is being made, what is wrong, how many of each thing there are now, in which time zone the hour of the nightly one is, and how the last way back went.
+Answers when the last good one was made, whether one is being made, what is wrong, how many of each thing there are now, at which hour the nightly one is made, in which time zone and how many of each kind are to stay, and how the last way back went.
 
 Access\: an API key with scope `view`
 
@@ -4680,9 +4680,9 @@ Read the settings Backups
 
 Answers the section as it is, with the tag for its next save. Of each secret it says how it is, never what it is.
 
-Access\: an API key with scope `view`
+Access\: an API key with scope `settings`
 
-Credentials\: `session` (cookie `__Host-senechal_kiro_session`) with scope `view` or `key` (HTTP bearer) with scope `view`
+Credentials\: `session` (cookie `__Host-senechal_kiro_session`) with scope `settings` or `key` (HTTP bearer) with scope `settings`
 
 Adapter\: `settingsapi`
 
@@ -8803,6 +8803,7 @@ Members of State
 | `last_good` | string | no | at most `35` characters; pattern `"^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\\.[0-9]{1,9})?(?:Z\|[+-][0-9]{2}:[0-9]{2})$"`; format `"date-time"` |
 | `restart_note` | string | no | |
 | `running` | string | no | at most `35` characters; pattern `"^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\\.[0-9]{1,9})?(?:Z\|[+-][0-9]{2}:[0-9]{2})$"`; format `"date-time"` |
+| `settings` | [`Settings`](#shape-settings) | no | |
 | `time_zone` | string | no | |
 
 ### Shape `StateResponse`

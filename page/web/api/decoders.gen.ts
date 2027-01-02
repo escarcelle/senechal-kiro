@@ -729,6 +729,10 @@ export const decodeState: Decoder<State> = (v) => {
     if ($v !== undefined && $v !== null) out.restart_note = reqStr(o, "restart_note", "$.state");
   }
   {
+    const $v = own(o, "settings");
+    if ($v !== undefined && $v !== null) out.settings = decodeSettings(own(o, "settings"));
+  }
+  {
     const $v = own(o, "time_zone");
     if ($v !== undefined && $v !== null) out.time_zone = reqStr(o, "time_zone", "$.state");
   }

@@ -90,7 +90,7 @@ A device counts as used while you are at the page. When the time is over while a
 
 ## API keys
 
-A key lets a script or another app use the server without a browser. Make one under **Account and security**. It is shown once. At first a new key can only look, and you tick what else it may do.
+A key lets a script or another app use the server without a browser. Make one under **Account and security**. It is shown once. At first a new key can only look, and you tick what else it may do. Leave **View** ticked, because most changes begin with reading what is there.
 
 | Right | What it allows |
 | --- | --- |
